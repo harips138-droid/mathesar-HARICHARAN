@@ -101,13 +101,13 @@
       errorsDisplayed={$form.hasChanges ? $templateErrors : []}
     />
 
-    {#if previewRecordId !== undefined}
-      <Preview
-        {table}
-        recordId={previewRecordId}
-        template={$templateConfig?.template ?? null}
-      />
-    {/if}
+    {#if previewRecordId}
+  <Preview
+    {table}
+    recordId={previewRecordId}
+    template={$templateConfig?.template ?? null}
+  />
+{/if}
 
     <FormSubmit
       {form}
