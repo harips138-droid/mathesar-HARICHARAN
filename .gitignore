@@ -203,3 +203,5 @@ config/settings/local.py
 
 # Transifex binary
 tx
+msar/
+mathesar-HARICHARAN/
